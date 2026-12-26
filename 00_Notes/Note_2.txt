@@ -143,7 +143,7 @@ Outer object → needed to create a non-static inner-class object.
    ├── collect()      → convert result to collection
    ├── forEach()      → perform action on each
    ├── count()        → count elements
-   ├── flatMap()      → Nexted collections
+   ├── flatMap()      → Transforms each element into a stream and flattens the streams.
    ├── peek()         → Inspect elements	
    ├── toList()       → Return an unmodifiable List (Java 16+)
    ├── min()          → Find minimum

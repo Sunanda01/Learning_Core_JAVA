@@ -1,0 +1,19 @@
+StreamAPI
+allows us to process data from collections such as List, Set, and arrays without writing explicit loops for every operation.
+
+Think of it as a pipeline through which data flows, gets filtered or transformed, and produces a result.
+
+// How does Stream API work?
+A Stream pipeline generally has three stages.
+1. Source
+Collection, Array, etc.
+list.stream()
+       |
+2. Intermediate Operations
+Filter, map, sorted, distinct...
+filter().map().sorted()
+       |
+3. Terminal Operation
+forEach, collect, count, reduce...
+collect()
+
