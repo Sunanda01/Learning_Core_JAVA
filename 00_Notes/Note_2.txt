@@ -128,7 +128,7 @@ Outer object → needed to create a non-static inner-class object.
    ├── Functional   → Exactly ONE abstract method also called SAM (Single Abstract Method)
    └── Marker       → ZERO abstract methods
 
->StreamAPI
+> StreamAPI
 - Stream is a way to process elements of a collection as a pipeline
    Stream API
    |
@@ -142,9 +142,19 @@ Outer object → needed to create a non-static inner-class object.
    ├── reduce()       → combine into one result
    ├── collect()      → convert result to collection
    ├── forEach()      → perform action on each
-   └── count()        → count elements
+   ├── count()        → count elements
+   ├── flatMap()      → Nexted collections
+   ├── peek()         → Inspect elements	
+   ├── toList()       → Return an unmodifiable List (Java 16+)
+   ├── min()          → Find minimum
+   ├── max()          → Find maximum
+   ├── findFirst()    → Get first element
+   ├── findAny()      → Get any element
+   ├── anyMatch()     → Check if any element matches
+   ├── allMatch()     → Check if all elements match
+   ├── noneMatch()    → Check if no element matches
 
->Map, Filter, Reduce, Sorted
+> Map, Filter, Reduce, Sorted
 
 | Method     | Purpose                            | Returns      |
 | ---------- | ---------------------------------- | ------------ |
@@ -153,14 +163,14 @@ Outer object → needed to create a non-static inner-class object.
 | reduce()   | Combine elements into one result   | Single value |
 | sorted()   | Sort elements                      | Stream       |
 
->Record
+> Record
 - Special type of class
 - Mainly for storing data
 - Less boilerplate
 - Immutable components
 Automatically provides: constructor + accessors + equals + hashCode + toString
 
->Sealed Class: allows us to restrict which classes can inherit from it. (restrict inheritance)
+> Sealed Class: allows us to restrict which classes can inherit from it. (restrict inheritance)
 - A class extending a sealed class must declare how its inheritance continues.
   It can be:
     final     → cannot be extended further
@@ -168,7 +178,7 @@ Automatically provides: constructor + accessors + equals + hashCode + toString
     non-sealed → removes the restriction
 - permits → specifies allowed subclasses
 
->Var => Local Variable Type Inference: lets the compiler infer the type of a local variable from its value, so we don't need to write the type explicitly.
+> Var => Local Variable Type Inference: lets the compiler infer the type of a local variable from its value, so we don't need to write the type explicitly.
  Important Rules:
     - Only for local variables: can use it only inside methods, constructors, and local blocks.
     - Must be initialized
